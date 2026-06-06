@@ -1,0 +1,15 @@
+{
+  "name": "shengai",
+  "productName": "笙Code",
+  "version": "4.0.0",
+  "description": "笙Code — 你的专属编码智能体",
+  "author": "ShengAI",
+  "main": "main.js",
+  "dependencies": {
+    "@agentclientprotocol/sdk": "^0.22.1",
+    "highlight.js": "^11.11.0",
+    "js-yaml": "^4.2.0",
+    "marked": "^15.0.7",
+    "uuid": "^11.1.0"
+  }
+}

@@ -1,0 +1,6 @@
+node_modules/
+*.bak
+*.omp-bak
+*.v2.bak
+.DS_Store
+error.log
